@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Display Page (Dark Mode)</title>
+    <style>
+        body {
+            font-family: "Georgia", serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 40px 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .gallery-container {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            width: 700px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #f5f5f5;
+            margin-bottom: 25px;
+            font-weight: normal;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        .art-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+            transition: background-color 0.3s ease;
+        }
+
+        .art-item:hover {
+            background-color: #2a2a2a;
+        }
+
+        .art-item img {
+            width: 150px;
+            height: auto;
+            border-radius: 4px;
+            border: 1px solid #444;
+            margin-right: 20px;
+        }
+
+        .art-details h3 {
+            margin: 0;
+            color: #fff;
+        }
+
+        .art-details p {
+            margin: 6px 0;
+            color: #aaa;
+        }
+
+        .art-details a {
+            color: #4caf50;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .art-details a:hover {
+            color: #81c784;
+            text-decoration: underline;
+        }
+
+        /* Optional Back button */
+        .back-btn {
+            display: inline-block;
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px 15px;
+            background-color: transparent;
+            color: #e0e0e0;
+            border: 1px solid #555;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background-color: #2b2b2b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h2>Art Display</h2>
+
+        <!-- Art 1 -->
+        <div class="art-item">
+            <img src="https://m.media-amazon.com/images/I/61pxhFbHBiL._SY450_.jpg" alt="Magical Stones">
+            <div class="art-details">
+                <h3>Magical Stones</h3>
+                <p>Artist: Imaginario</p>
+                <a href="magical stones.html">View More</a>
+            </div>
+        </div>
+
+        <!-- Art 2 -->
+        <div class="art-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/330px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg" alt="Mona Lisa">
+            <div class="art-details">
+                <h3>Mona Lisa</h3>
+                <p>Artist: Leonardo da Vinci</p>
+                <a href="Mona_Lisa.html">View More</a>
+            </div>
+        </div>
+
+        <!-- Art 3 -->
+        <div class="art-item">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/7/74/PicassoGuernica.jpg/330px-PicassoGuernica.jpg" alt="Guernica">
+            <div class="art-details">
+                <h3>Guernica</h3>
+                <p>Artist: Pablo Picasso</p>
+                <a href="Guernica.html">View More</a>
+            </div>
+        </div>
+
+        <!-- Art 4 -->
+        <div class="art-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/500px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg" alt="Wanderer above the Sea of Fog">
+            <div class="art-details">
+                <h3>Wanderer above the Sea of Fog</h3>
+                <p>Artist: Caspar David Friedrich</p>
+                <a href="Sea_of_Fog.html">View More</a>
+            </div>
+        </div>
+
+        <!-- Art 5 -->
+        <div class="art-item" style="border-bottom: none;">
+            <img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/436154/795940/main-image" alt="Portraits at the Stock Exchange">
+            <div class="art-details">
+                <h3>Portraits at the Stock Exchange</h3>
+                <p>Artist: Edgar Degas</p>
+                <a href="At the Bourse.html">View More</a>
+            </div>
+        </div>
+
+        <a href="Gallery home page.html" class="back-btn">← Back to Home</a>
+    </div>
+
+</body>
+</html>
